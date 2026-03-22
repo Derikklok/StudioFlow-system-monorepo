@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/Derikklok/StudioFlow.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Derikklok/Studio-Flow-Prototype-1-performance-improvement-v1.git
